@@ -1,0 +1,18 @@
+<h2>Nuevo Cliente</h2>
+
+<form method="POST" action="index.php?action=crear">
+    <div class="mb-3">
+        <label for="nombre" class="form-label">Nombre</label>
+        <input type="text" class="form-control" id="nombre" name="nombre" required>
+    </div>
+    <div class="mb-3">
+        <label for="apellido" class="form-label">Apellido</label>
+        <input type="text" class="form-control" id="apellido" name="apellido" required>
+    </div>
+    <div class="mb-3">
+        <label for="nro_dni" class="form-label">Nro DNI</label>
+        <input type="text" class="form-control" id="nro_dni" name="nro_dni" maxlength="8" required>
+    </div>
+    <button type="submit" class="btn btn-success">Guardar</button>
+    <a href="index.php" class="btn btn-secondary">Cancelar</a>
+</form>
